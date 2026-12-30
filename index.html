@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rivercity By Winser · Performance</title>
+<link rel="icon" href="assets/img/icon.png"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div id="login" class="login" hidden>
+  <div class="login-card">
+    <div class="brands">
+      <img src="assets/img/propertypistol-logo.png" alt="PropertyPistol" height="30">
+    </div>
+    <div class="login-head">
+      <p class="eyebrow">Mandate performance report</p>
+      <h1>Rivercity By Winser</h1>
+      <p class="muted">Mankol, Ahmedabad</p>
+    </div>
+    <form id="loginForm" class="form" autocomplete="on">
+      <label><span>Email</span><input id="user" name="username" type="email" inputmode="email" autocomplete="username" placeholder="name@propertypistol.com" required></label>
+      <label><span>Password</span><input id="pass" name="password" type="password" autocomplete="current-password" required></label>
+      <p id="loginErr" class="err" role="alert"></p>
+      <button class="btn btn-ink btn-block" type="submit">Sign in</button>
+    </form>
+    <p class="login-foot">Reporting by PropertyPistol for the Rivercity By Winser mandate</p>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="top-in">
+      <div class="brands">
+        <img src="assets/img/propertypistol-logo.png" alt="PropertyPistol" height="26">
+      </div>
+      <div class="top-title">
+        <h1 id="projTitle">Rivercity By Winser</h1>
+        <span id="projSub" class="muted">Mankol, Ahmedabad mandate · Google and Meta performance</span>
+      </div>
+      <div class="top-meta">
+        <span id="updated" class="small muted"></span>
+        <span id="roleTag" class="tag"></span>
+        <button id="alertBtn" class="btn btn-sm alert-btn" hidden aria-haspopup="dialog"><span class="alert-ico" aria-hidden="true">!</span><span id="alertCount">0</span> need attention</button>
+        <div class="dl-wrap">
+          <button id="dlBtn" class="btn btn-sm btn-ink" aria-haspopup="true" aria-expanded="false">Download</button>
+          <div id="dlMenu" class="dl-menu" hidden>
+            <button data-dl="pdf"><strong>PDF</strong><span>This tab, as it looks now</span></button>
+            <button data-dl="xlsx"><strong>Excel</strong><span>All tables and date-wise campaign spend</span></button>
+            <p>Uses the dates and channel you have picked.</p>
+          </div>
+        </div>
+        <button id="logout" class="btn btn-sm">Sign out</button>
+      </div>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+  </header>
+  <div id="draftBar" class="draft" hidden></div>
+  <main id="view" class="wrap"></main>
+  <footer class="wrap foot small muted">Leads, QL and status come from the PropertyPistol CRM. Spend comes from the Google Ads and Meta Ads reports, in INR. Site visits, EOI and bookings are entered by the PropertyPistol team.</footer>
+</div>
+
+<div id="alertModal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="alertTitle">
+    <header class="modal-h">
+      <div><h2 id="alertTitle">Campaigns that need attention</h2><p id="alertSub" class="small muted"></p></div>
+      <button class="btn btn-sm btn-quiet" data-alert="close" aria-label="Close">✕</button>
+    </header>
+    <div id="alertList" class="modal-b"></div>
+    <footer class="modal-f"><span class="small muted">Checked on the last 7 days of data each time the dashboard opens and after every upload.</span><button class="btn btn-ink" data-alert="close">Got it</button></footer>
+  </div>
+</div>
+<div id="toast" class="toast" hidden role="status"></div>
+
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
